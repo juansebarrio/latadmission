@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "bash(git *)",
+      "bash(npm *)",
+      "bash(npx *)",
+      "bash(supabase *)",
+      "bash(node *)",
+      "bash(cat *)",
+      "bash(ls *)",
+      "bash(mkdir *)",
+      "bash(cp *)",
+      "bash(mv *)",
+      "bash(rm *)",
+      "bash(echo *)",
+      "bash(grep *)",
+      "bash(find *)",
+      "bash(touch *)",
+      "bash(chmod *)",
+      "bash(curl *)"
+    ],
+    "deny": [
+      "bash(rm -rf /)",
+      "bash(curl * | bash *)"
+    ]
+  },
+  "env": {
+    "ANTHROPIC_MODEL": "claude-sonnet-4-20250514"
+  }
+}
