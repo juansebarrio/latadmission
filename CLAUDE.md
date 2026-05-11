@@ -21,7 +21,7 @@ Landing page de LatAdmissions. Diseño editorial académico de prestige. Mockup 
 
 | Componente | Tecnología |
 |---|---|
-| App (M1) | Next.js 14+ App Router, TypeScript, Vercel |
+| App (M1) | Next.js 16+ App Router, React 19, TypeScript estricto, Vercel |
 | Web (bonificada) | Astro, Vercel |
 | DB / Auth | Supabase Pro, RLS siempre |
 | Jobs async | Trigger.dev v3 |
@@ -44,7 +44,7 @@ Landing page de LatAdmissions. Diseño editorial académico de prestige. Mockup 
 
 ## Workflow paralelo
 
-Ver protocolo completo en `docs/workflow-paralelo.md`. Resumen operativo:
+Resumen operativo:
 
 - Ramas: `feat/juanse-*` o `feat/julian-*`
 - PRs < 300 líneas, una sola cosa por PR
@@ -71,9 +71,10 @@ IA con MD personal · recordatorios automáticos · LinkedIn auto-content · Cal
 
 ## Referencias
 
-- `docs/session-handoff.md` — estado actual + qué construir primero
 - `docs/business-context.md` — perfil del cliente, negocio, audiencia
 - `docs/database-schema.md` — schema completo con RLS y triggers
 - `docs/development-roadmap.md` — plan semana a semana
-- `docs/workflow-paralelo.md` — protocolo de trabajo en paralelo
-- `docs/web/mockup.html` — HTML del diseño de la landing
+- `docs/setup-checklist.md` — cuentas externas, blockers día 1
+- `docs/kanban-spec.md` + `docs/kanban-mockup.png` — spec de la pantalla principal del módulo 1
+- `docs/decisions.md` — log de decisiones técnicas (registrar cada decisión no obvia)
+- `prompts/INITIAL_PROMPT.md` y `prompts/KANBAN_PROMPT.md` — prompts canon para arrancar sesiones
